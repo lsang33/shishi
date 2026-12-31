@@ -1,6 +1,6 @@
 const root = new URL(self.registration.scope);
 const prefix = 'shishi:' + root.pathname + ':';
-const cacheName = prefix + "c0bc4e22d9478ff8";
+const cacheName = prefix + "d81530d6bec38eee";
 const urls = new Set(
   [
     './',
@@ -32,6 +32,8 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   url.search = '';
+  // Hash navigation selects a view in app.js. All views use the same cached HTML.
+  url.hash = '';
   if (url.href === new URL('index.html', root).href) url.href = root.href;
   if (!urls.has(url.href)) return;
   event.respondWith(
