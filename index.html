@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#f5f8f7" />
+    <meta name="referrer" content="no-referrer" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://shishi-96fc2fd2cf9a.study-time-d2cf9a.workers.dev; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta name="study-api" content="https://shishi-96fc2fd2cf9a.study-time-d2cf9a.workers.dev" />
+    <title>拾时 · 学习时间</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <link rel="icon" href="./icon-192.png" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <a href="#home" class="brand"
+          ><img src="./icon-192.png" width="36" height="36" alt="" />拾时</a
+        >
+        <nav></nav>
+        <div class="tools">
+          <button id="sync"></button><button id="add" class="primary"></button>
+        </div>
+      </div>
+    </header>
+    <main>正在打开学习记录…</main>
+    <dialog id="sheet"></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
